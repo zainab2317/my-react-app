@@ -1,0 +1,26 @@
+name: Deploy dist to diploi branch
+
+on:
+  push:
+    branches:
+      - main
+      - master
+
+permissions:
+  contents: write
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    # Only run this deploy job if the commit message contains the word "build"
+    if: contains(github.event.head_commit.message, 'build')
+    steps:
+      - name: Checkout Repository
+        uses: actions/checkout@v4
+
+      - name: Deploy dist Contents to diploi Branch
+        uses: JamesIves/github-pages-deploy-action@v4
+        with:
+          branch: diploi
+          folder: dist
+          clean: true # Automatically remove obsolete files in the target branch
