@@ -30,10 +30,10 @@ function Navbar({ theme, toggleTheme }) {
             About Me
           </NavLink>
           <NavLink 
-            to="/products" 
+            to="/projects" 
             className={({ isActive }) => isActive ? `${styles.link} ${styles.active}` : styles.link}
           >
-            Products
+            Projects
           </NavLink>
           <NavLink 
             to="/experience" 
@@ -81,11 +81,11 @@ function Navbar({ theme, toggleTheme }) {
           About Me
         </NavLink>
         <NavLink 
-          to="/products" 
+          to="/projects" 
           className={({ isActive }) => isActive ? `${styles.mobileLink} ${styles.active}` : styles.mobileLink}
           onClick={closeMenu}
         >
-          Products
+          Projects
         </NavLink>
         <NavLink 
           to="/experience" 

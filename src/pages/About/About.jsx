@@ -46,7 +46,7 @@ function About() {
           <p className={styles.bioText}>{personalInfo.bio}</p>
           
           <div className={styles.ctaGroup}>
-            <Link to="/products" className={styles.primaryBtn}>
+            <Link to="/projects" className={styles.primaryBtn}>
               View My Work <ArrowRight size={18} />
             </Link>
             <Link to="/contact" className={styles.secondaryBtn}>

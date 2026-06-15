@@ -1,5 +1,5 @@
 import React, { useState, useEffect } from 'react';
-import { BrowserRouter, Routes, Route, Navigate } from 'react-router-dom';
+import { HashRouter, Routes, Route, Navigate } from 'react-router-dom';
 import Navbar from './components/Navbar/Navbar';
 import About from './pages/About/About';
 import Products from './pages/Products/Products';
@@ -25,7 +25,7 @@ function App() {
   };
 
   return (
-    <BrowserRouter>
+    <HashRouter>
       <div className="app-container">
         {/* Navigation Bar */}
         <Navbar theme={theme} toggleTheme={toggleTheme} />
@@ -35,7 +35,7 @@ function App() {
           <Routes>
             <Route path="/" element={<Navigate to="/about" replace />} />
             <Route path="/about" element={<About />} />
-            <Route path="/products" element={<Products />} />
+            <Route path="/projects" element={<Products />} />
             <Route path="/experience" element={<Experience />} />
             <Route path="/resume" element={<Resume />} />
             <Route path="/contact" element={<Contact />} />
@@ -62,7 +62,7 @@ function App() {
           </div>
         </footer>
       </div>
-    </BrowserRouter>
+    </HashRouter>
   );
 }
 
